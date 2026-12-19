@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alder &amp; Loom Botanicals — Herbal Blends &amp; Custom Inquiries</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <p class="eyebrow">Small-Batch Herbal Tea &amp; Apothecary</p>
+      <h1>Alder &amp; Loom Botanicals</h1>
+      <p class="subtitle">Filter blends by mood, save favorites for later, and request a custom blend.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="catalog-section" aria-labelledby="catalog-heading">
+      <div class="catalog-header">
+        <h2 id="catalog-heading">Seasonal Herbal Blends</h2>
+        <div class="filter-controls" role="group" aria-label="Filter herbal blends">
+          <button type="button" class="filter-btn" data-filter="all">All Blends</button>
+          <button type="button" class="filter-btn" data-filter="calming">Calming</button>
+          <button type="button" class="filter-btn" data-filter="energizing">Energizing</button>
+        </div>
+      </div>
+
+      <p id="favorites-summary" class="favorites-summary" aria-live="polite"></p>
+      <div id="blend-list" class="blend-grid"></div>
+    </section>
+
+    <section class="inquiry-section" aria-labelledby="inquiry-heading">
+      <h2 id="inquiry-heading">Custom Blend Inquiry</h2>
+      <p class="form-intro">Looking for a custom tea blend or gift box? Share your details below.</p>
+
+      <form id="custom-blend-form" novalidate>
+        <div class="form-group">
+          <label for="inquiry-name">Your Name</label>
+          <input id="inquiry-name" name="name" type="text" placeholder="Jordan Taylor" />
+        </div>
+
+        <div class="form-group">
+          <label for="inquiry-email">Email Address</label>
+          <input id="inquiry-email" name="email" type="email" placeholder="jordan@example.com" />
+        </div>
+
+        <div class="form-group">
+          <label for="inquiry-notes">Blend Preferences or Questions</label>
+          <textarea
+            id="inquiry-notes"
+            name="notes"
+            rows="4"
+            placeholder="Tell us what flavors, herbs, or occasions you have in mind..."
+          ></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Inquiry</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Alder &amp; Loom Botanicals. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
